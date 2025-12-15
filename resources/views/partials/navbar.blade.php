@@ -3,7 +3,9 @@
         <div class="flex justify-between h-16">
             <div class="flex">
                 <a href="{{ route('home') }}" class="flex items-center">
-                    <span class="text-xl font-bold">Your Name</span>
+                    {{-- Primary logo: PHP-themed. If you want Tech-themed, replace with images/logo-tech.svg --}}
+                    <img src="{{ asset('images/logo-php.svg') }}" alt="{{ config('app.name') }}" class="h-8 w-8 mr-3" />
+                    <span class="text-xl font-bold">{{ config('app.name') }}</span>
                 </a>
             </div>
             <div class="flex items-center space-x-4">
