@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Simple accessible SVG logo: circle with initials and contrasting slash mark -->
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128" role="img" aria-labelledby="logoTitle">
+  <title id="logoTitle">{{ APP_NAME }}</title>
+  <defs>
+    <linearGradient id="g" x1="0" x2="1">
+      <stop offset="0%" stop-color="#06b6d4"/>
+      <stop offset="100%" stop-color="#7c3aed"/>
+    </linearGradient>
+  </defs>
+  <rect width="128" height="128" rx="20" fill="url(#g)" />
+  <g fill="#ffffff" font-family="Inter, Arial, sans-serif" font-weight="700" font-size="48" text-anchor="middle" dominant-baseline="central">
+    <text x="64" y="66">DEV</text>
+  </g>
+</svg>

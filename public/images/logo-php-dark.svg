@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Dark mode variant of the PHP-themed logo (light text on dark background) -->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" width="120" height="120" role="img" aria-labelledby="phpLogoDarkTitle">
+  <title id="phpLogoDarkTitle">PHP Expert Logo (Dark)</title>
+  <rect width="120" height="120" rx="20" fill="#0f172a" />
+  <g transform="translate(0,6)">
+    <path d="M28 42 L20 60 L28 78" stroke="#94a3b8" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+    <path d="M92 42 L100 60 L92 78" stroke="#94a3b8" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+    <text x="60" y="64" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-weight="700" font-size="28" fill="#e6eef8">PHP</text>
+  </g>
+</svg>

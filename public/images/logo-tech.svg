@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Tech-themed logo: minimal chevrons with 'TECH' label -->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 140 120" width="140" height="120" role="img" aria-labelledby="techLogoTitle">
+  <title id="techLogoTitle">Tech Expert Logo</title>
+  <rect width="140" height="120" rx="20" fill="#0ea5a6" />
+  <g fill="#ffffff" font-family="Inter, Arial, sans-serif" font-weight="700">
+    <text x="70" y="44" text-anchor="middle" font-size="34">&lt;/&gt;</text>
+    <text x="70" y="84" text-anchor="middle" font-size="18">TECH EXPERT</text>
+  </g>
+</svg>
